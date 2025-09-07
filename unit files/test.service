@@ -1,0 +1,11 @@
+[Unit]
+Description=Monitoring test process
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/monitoring.sh
+
+[Install]
+WantedBy=multi-user.target
